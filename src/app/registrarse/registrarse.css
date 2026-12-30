@@ -1,0 +1,107 @@
+﻿.registro-page {
+  padding: 10px 0 20px;
+}
+
+.form-wrap {
+  max-width: 760px;
+}
+
+.registro-form {
+  max-width: 700px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+.field input {
+  width: 320px;
+  max-width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #cfcfcf;
+  border-radius: 2px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.btn-registrar {
+  margin-top: 6px;
+  padding: 8px 14px;
+  background: #2f6df6;
+  color: #fff;
+  border: 1px solid #2a61da;
+  border-radius: 3px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-registrar:hover {
+  filter: brightness(0.96);
+}
+
+.table-wrap {
+  margin-top: 26px;
+  max-width: 760px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+}
+
+.users-table th,
+.users-table td {
+  border: 1px solid #d9d9d9;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.users-table th {
+  background: #f3f3f3;
+  font-weight: 700;
+  color: #333;
+}
+
+.fila-reciente td {
+  background: #2f80ed;
+  color: #fff;
+}
+
+.alert {
+  max-width: 700px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.alert-success {
+  background: #ecfdf5;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.estado {
+  color: #666;
+  font-size: 14px;
+  padding: 8px 0;
+  margin: 0;
+}

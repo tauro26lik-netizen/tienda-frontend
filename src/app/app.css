@@ -1,0 +1,113 @@
+﻿:host {
+  display: block;
+  min-height: 100vh;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: #f7f9fc;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: #1b2a4a;
+  color: #fff;
+  height: 64px;
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 6px 0;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #fff;
+}
+
+.hero {
+  min-height: 140px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(96, 165, 250, 0.45), transparent 45%),
+    linear-gradient(90deg, #152a4e 0%, #1e40af 55%, #2563eb 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 1rem;
+  color: #dbeafe;
+}
+
+.content {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 16px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.footer {
+  background: #1b2a4a;
+  color: #fff;
+  text-align: center;
+  padding: 18px 16px;
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .nav {
+    gap: 18px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}

@@ -1,0 +1,27 @@
+﻿<div class="app-shell">
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" routerLink="/inicio">Mi Tienda</a>
+
+      <nav class="nav">
+        <a routerLink="/inicio" routerLinkActive="active" class="nav-link">Inicio</a>
+        <a routerLink="/productos" routerLinkActive="active" class="nav-link">Productos</a>
+        <a routerLink="/ventas" routerLinkActive="active" class="nav-link">Ventas</a>
+        <a routerLink="/registrarse" routerLinkActive="active" class="nav-link">Registrarse</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Bienvenidos a Mi Tienda</h1>
+    <p>Encuentra los mejores productos al mejor precio</p>
+  </section>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Mi Tienda - Todos los derechos reservados</p>
+  </footer>
+</div>

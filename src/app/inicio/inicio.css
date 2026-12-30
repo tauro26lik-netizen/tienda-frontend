@@ -1,0 +1,38 @@
+.inicio {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.06);
+}
+
+.inicio h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.inicio p {
+  margin: 0 0 20px;
+  color: #6b7280;
+}
+
+.inicio-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.inicio-link {
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.inicio-link.secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
